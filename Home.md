@@ -5,3 +5,6 @@
 
 # Plugins
 * [External Plugins](http://github.com/Raynes/sexpbot/wiki/External-Plugins) -- A list of plugins not included in sexpbot.
+
+# Miscellaneous
+* [Command List](https://github.com/Raynes/sexpbot/wiki/Commands) 
