@@ -6,6 +6,7 @@ This is a list of commands and hooks categorized by the plugin they are defined 
 This plugin defines useful Clojure-specific functionality, such as Clojure code evaluation.
 
 * Evaluation is a hook triggered by user-configurable prefixes.
+* source: Looks up the line number in the metadata of a var and uses that line-number to construct a URL to the line of the source code on Github.
 
 ## Haskell
 This plugin is analogous to the Clojure plugin. It provides Haskell utilities such as evaluation powered by the tryhaskell API or a local mueval installation.
