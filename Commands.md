@@ -187,3 +187,8 @@ Defines leetspeak functionality.
 Defines let me google that for you functionality.
 
 * lmgtfy: Constructs a lmgtfy search URL. If you put @nickname at the end, the message will be directed towards a specific user.
+
+## Brainfuck
+Defines a Brainfuck interpreter
+
+* bf: Execute brainfuck.
