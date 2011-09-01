@@ -1,5 +1,5 @@
-(ns sexpbot.plugins.hello
-  (:use sexpbot.registry))
+(ns lazybot.plugins.hello
+  (:use lazybot.registry))
 
 (defplugin
   (:cmd

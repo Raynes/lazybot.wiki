@@ -55,7 +55,7 @@ Defines fortune cookie functionality
 * fortune: Get a fortune cookie message.
 
 ## Help
-Defines help functionality. This plugin is sexpbot's help system.
+Defines help functionality. This plugin is lazybot's help system.
 
 * addtopic: Add a help topic.
 * rmtopic: Remove a help topic.
@@ -76,13 +76,13 @@ This plugin just logs pre-configured channels.
 Defines max user functionality.
 
 * This plugin has a hook that listens for joins and keeps track of the number of users in a channel, and saves the number as the maximum whenever it exceeds the previous maximum.
-* max: Tells you the maximum number of users that sexpbot has ever seen in this channel
+* max: Tells you the maximum number of users that lazybot has ever seen in this channel
 
 ## Mute
-Defines functionality for shutting sexpbot up
+Defines functionality for shutting lazybot up
 
-* mute: Mutes sexpbot in this channel
-* unmute: Unmutes sexpbot in this channel.
+* mute: Mutes lazybot in this channel
+* unmute: Unmutes lazybot in this channel.
 
 ## RSS
 Defines half-assed functionality for reading RSS and atom feeds
