@@ -5,7 +5,7 @@ to touch any existing code. Here's how it works:
 
 ## Fork off
 
-If you are reading this page at www.github.com/Raynes/sexpbot/wiki...you're
+If you are reading this page at [www.github.com/flatland/lazybot/wiki]()...you're
 doing it wrong! See the [Fork][] button in the upper right, right above the
 Wiki button you pushed? Go press it, and get your very own copy of
 sexpbot. Then start reading your version of this guide.
