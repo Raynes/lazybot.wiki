@@ -1,6 +1,6 @@
 # Get started writing for lazybot
 
-Sexpbot is based on a plugin system, so you can write a plugin without having
+Lazybot is based on a plugin system, so you can write a plugin without having
 to touch any existing code. Here's how it works:
 
 ## Fork off
