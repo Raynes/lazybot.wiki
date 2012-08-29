@@ -108,7 +108,7 @@ Defines timer functionality. You can add timers, delete timers, and view timers.
 
 * timer: Creates a new timer. You supply the amount of time you want the timer to run and a message for it to print when time runs out. Time is represented like 0:0:0.
 * timers: Prettyprints the currently running timers.
-* dl-timer: Delete a timer using it's unique number.
+* dl-timer: Delete a timer using its unique number.
 
 ## Translate
 Defines language translation functionality using google translate.
@@ -149,7 +149,7 @@ Defines various useless and useful functionality that doesn't really have a home
 * rape: Prints an amusing message directed at a person you specify.
 * coin: Flip a coin.
 * what: Print an amusing message.
-* pangram?: Checks to see if it's input string is a pangram.
+* pangram?: Checks to see if its input string is a pangram.
 * fuck: <sender>: no u
 * setnick: Change the bot's nickname.
 * exists?: See if a directory exists on the machine that runs the bot. Fun for trying to find the botter's porn folder.
@@ -181,7 +181,7 @@ These commands are pretty self-explanatory.
 ## Leet
 Defines leetspeak functionality.
 
-* elite: Convert text to it's leetspeak equivalent. 
+* elite: Convert text to its leetspeak equivalent. 
 
 ## Lmgtfy
 Defines let me google that for you functionality.
