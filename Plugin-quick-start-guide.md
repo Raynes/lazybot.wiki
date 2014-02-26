@@ -5,7 +5,7 @@ to touch any existing code. Here's how it works:
 
 ## Fork off
 
-If you are reading this page at [www.github.com/flatland/lazybot/wiki]()...you're
+If you are reading this page at [www.github.com/Raynes/lazybot/wiki]()...you're
 doing it wrong! See the [Fork][] button in the upper right, right above the
 Wiki button you pushed? Go press it, and get your very own copy of
 lazybot. Then start reading your version of this guide.
@@ -149,6 +149,6 @@ first:
 But eventually, it will probably get pulled and included. Congratulations,
 you're now a contributor to lazybot!
 
-[Fork]: https://github.com/flatland/lazybot/wiki#fork_box
+[Fork]: https://github.com/Raynes/lazybot/wiki#fork_box
 [plugin]: plugin.clj
 [mongodb]: http://www.mongodb.org/display/DOCS/Quickstart
