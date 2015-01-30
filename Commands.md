@@ -64,10 +64,10 @@ Defines help functionality. This plugin is lazybot's help system.
 ## Karma
 Defines karma functionality. Mostly just for fun.
 
-* There are hooks for the inc and dec functions that make them look like Clojure code: (inc nickname) and (dec nickname).
+* There are hooks for the inc and dec functions that make them look like Clojure code: (inc nickname), (dec nickname), and (identity nickname).
 * inc: Increment someone's karma
 * dec: Decrement someone's karma
-* karma: Check someone's karma.
+* identity: Check someone's karma.
 
 ## Logger
 This plugin just logs pre-configured channels.
